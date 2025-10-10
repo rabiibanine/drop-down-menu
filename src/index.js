@@ -1,7 +1,15 @@
-import { DropDownMenu } from "./DropDownMenu";
+import { DropDownMenu } from "./DropDownMenu.js";
 
-const baton = document.querySelector(".baton");
+import "./DropDownMenu.css";
+// Temp style import
+import "./temp.css";
 
-const dropDown1 = new DropDownMenu({});
+const liFile = document.querySelector(".li-file");
+const liAbout = document.querySelector(".li-about");
 
-dropDown1.render(baton);
+const fileDropDown = new DropDownMenu({ items: [ { name : "Copy"} , { name: "Paste"} , { name: "Cut"}], type: "hover", changeToPointer: true});
+const aboutDropDown = new DropDownMenu({ items: [ { name : "Information"}, { name: "Contact"}, { name: "Version"}], type: "hover"});
+
+fileDropDown.render(liFile);
+aboutDropDown.render(liAbout);
+
