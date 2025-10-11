@@ -1,3 +1,6 @@
+* {
+    box-sizing: border-box;
+}
 body {
     display: flex;
     width: 100%;
@@ -10,5 +13,19 @@ body {
     padding: 0;
     list-style: none;
     display: flex;
-    gap: 10px;
+    gap: 20px;
+
+    font-family: "Fira Code", Arial, Helvetica, sans-serif;
+
+}
+
+.main-list > * {
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+.main-list > *:hover {
+    padding: 5px 10px;
+    background-color: black;
+    color: white;
 }

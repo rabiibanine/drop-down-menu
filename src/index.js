@@ -1,4 +1,7 @@
+// Module Imports
 import { DropDownMenu } from "./DropDownMenu.js";
+
+// Image Imports
 
 import "./DropDownMenu.css";
 // Temp style import
@@ -7,9 +10,20 @@ import "./temp.css";
 const liFile = document.querySelector(".li-file");
 const liAbout = document.querySelector(".li-about");
 
-const fileDropDown = new DropDownMenu({ items: [ { name : "Copy"} , { name: "Paste"} , { name: "Cut"}], type: "hover", changeToPointer: true});
-const aboutDropDown = new DropDownMenu({ items: [ { name : "Information"}, { name: "Contact"}, { name: "Version"}], type: "hover"});
+const fileDropDown = new DropDownMenu({
+    items: [{ name: "Copy", icon: true }, { type: "separator" }, { name: "Paste" }, { name: "Cut" }],
+    trigger: "hover",
+    changeToPointer: true,
+    offset: { x: 10, y: 10},
+    center: true,
+});
+const aboutDropDown = new DropDownMenu({
+    items: [{ name: "Information" }, { name: "Contact" }, { name: "Version" }],
+    trigger: "click",
+    changeToPointer: true,
+    offset: { x: 10, y: 10},
+    center: true,
+});
 
 fileDropDown.render(liFile);
 aboutDropDown.render(liAbout);
-

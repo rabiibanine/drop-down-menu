@@ -1,16 +1,35 @@
-#ddm {
+.ddm {
     display: none;
 }
 
-#ddm.visible {
+.ddm.visible {
+    color: initial;
     padding: 0;
-    position: absolute;
     display: flex;
+    position: absolute;
     flex-direction: column;
-    gap: 6px;
     list-style: none;
+    border: 1px solid black;
+    border-radius: 2px;
+    top: 0;
+    left: 0;
 }
 
-#ddm_item {
-    border-bottom: 1px solid rgba(0, 0, 0, 0.25);
+.ddm__separator {
+    border-top: 1px solid black;
 }
+
+.ddm__item {
+    display: flex;
+    gap: 4px;
+}
+
+.ddm__item-icon {
+    width: 16px;
+}
+
+.ddm__item-label {
+    margin: 0;
+    padding: 0;
+}
+
