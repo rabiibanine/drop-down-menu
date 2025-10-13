@@ -14,10 +14,6 @@ The first argument to give to the class constructor is an items array, each arra
 
 The name entry is pretty simple, it describes the label that is going to be used for that item.
 
-#### items.icon (TODO)
-
-When provided, an icon will be attached to the item on the left side.
-
 #### items.type
 
 The type allows the item to become a separator, it allows only two values: "item", "separator". Choosing "separator" will ignore all the item properties and append a line in the menu instead.

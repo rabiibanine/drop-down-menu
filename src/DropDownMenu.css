@@ -1,3 +1,9 @@
+:root {
+
+    
+
+}
+
 .ddm {
     display: none;
 }
@@ -13,6 +19,14 @@
     border-radius: 2px;
     top: 0;
     left: 0;
+}
+
+.ddm.visible.dark {
+
+}
+
+.ddm.visible.light {
+
 }
 
 .ddm__separator {

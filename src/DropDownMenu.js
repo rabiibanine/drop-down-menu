@@ -1,9 +1,6 @@
 // Style Imports
 import "./DropDownMenu.css";
 
-// Image Imports
-import Icon from "./icon.svg";
-
 export class DropDownMenu {
 
     // The constructor contains defaults
@@ -29,14 +26,6 @@ export class DropDownMenu {
                 // # Item Html Element
                 const itemHTMLElement = document.createElement("li");
                 itemHTMLElement.classList.add("ddm__item");
-
-                // ## Item Icon
-                if (item.icon) {
-                    const icon = document.createElement("img");
-                    icon.classList.add("ddm__item-icon");
-                    icon.src = Icon;
-                    itemHTMLElement.appendChild(icon);
-                }
 
                 // ## Item Label
                 const label = document.createElement("p")

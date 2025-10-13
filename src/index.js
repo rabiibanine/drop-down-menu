@@ -11,7 +11,7 @@ const liFile = document.querySelector(".li-file");
 const liAbout = document.querySelector(".li-about");
 
 const fileDropDown = new DropDownMenu({
-    items: [{ name: "Copy", icon: true }, { type: "separator" }, { name: "Paste" }, { name: "Cut" }],
+    items: [{ name: "Copy" },  { name: "Paste" }, { name: "Cut" }, { type: "separator" }, { name: "Exit"}],
     trigger: "hover",
     changeToPointer: true,
     offset: { x: 10, y: 10},
