@@ -1,19 +1,26 @@
-:root {
 
-    
+:root {
 
 }
 
 .ddm {
-    display: none;
+    display: flex;
+    flex-direction: column;
+    visibility: hidden;
+    opacity: 0;
+    padding: 0;
+    position: absolute;
 }
 
 .ddm.visible {
-    color: initial;
-    padding: 0;
-    display: flex;
+    visibility: visible;
+    opacity: 1;
     position: absolute;
+    display: flex;
     flex-direction: column;
+    cursor: initial;
+
+    color: initial;
     list-style: none;
     border: 1px solid black;
     border-radius: 2px;
@@ -29,6 +36,13 @@
 
 }
 
+.ddm__bridge {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    cursor: initial;
+}
+
 .ddm__separator {
     border-top: 1px solid black;
 }
@@ -36,6 +50,7 @@
 .ddm__item {
     display: flex;
     gap: 4px;
+    cursor: pointer;
 }
 
 .ddm__item-icon {

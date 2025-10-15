@@ -33,3 +33,11 @@ This option allows control over how far the DDM will be from the attached contai
 ### options.center
 
 This option automatically centers the DDM relative to the container. This option will disregard the 
+
+### options.theme
+
+This option selects a preconfigured theme, current available themes are "white" (default), "dark", "no-theme". The no theme option gives you a barren template of the ddm to for you to customize using custom style options.
+
+### options.styles
+
+This option accepts a styles object, the styles object is then assigned to the corresponding ddm.

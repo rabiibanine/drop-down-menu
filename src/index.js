@@ -14,15 +14,18 @@ const fileDropDown = new DropDownMenu({
     items: [{ name: "Copy" },  { name: "Paste" }, { name: "Cut" }, { type: "separator" }, { name: "Exit"}],
     trigger: "hover",
     changeToPointer: true,
-    offset: { x: 10, y: 10},
+    offset: { x: 0, y: 0},
     center: true,
 });
 const aboutDropDown = new DropDownMenu({
     items: [{ name: "Information" }, { name: "Contact" }, { name: "Version" }],
     trigger: "click",
     changeToPointer: true,
-    offset: { x: 10, y: 10},
+    offset: { x: 0, y: 0},
     center: true,
+    customStyles: {
+        backgroundColor: "red",
+    }
 });
 
 fileDropDown.render(liFile);
