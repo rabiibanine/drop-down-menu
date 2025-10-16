@@ -38,6 +38,8 @@ This option automatically centers the DDM relative to the container. This option
 
 This option selects a preconfigured theme, current available themes are "white" (default), "dark", "no-theme". The no theme option gives you a barren template of the ddm to for you to customize using custom style options.
 
-### options.styles
+-- Certain custom css properties might cause the ddms to behave in a bizarre way, customize with caution! (Example: When I tried changing the font, which in the code was changed before the center offset was calculated, the code couldn't center the ddm, so I had to cut and paste the code before that executed, I haven't thoroughly tested so idk if other bugs like this exist).
 
-This option accepts a styles object, the styles object is then assigned to the corresponding ddm.
+### options.customDDMStyle
+
+This options applies styles to the ddm itself. For more rigourous style setting, I recommend downloading the repository and setting the styles using the src code. (I've tried providing more customizability but my skills and priorities don't allow me to do so currently :p).

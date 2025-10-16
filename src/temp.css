@@ -29,7 +29,3 @@ body {
     background-color: black;
     color: white;
 }
-
-.main-list > *:active {
-    translate: 1px 1px;
-}

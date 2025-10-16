@@ -10,17 +10,25 @@ export class DropDownMenu {
         changeToPointer = false,
         offset = { x: 0, y: 0 },
         center = false,
-        theme = "light",
+        theme = "",
+        customDDMStyles = {},
     } = {}) {
         // DDM Html Element
-        ((this.options = { trigger, changeToPointer, offset, center, theme }),
-            (this.itemsHTMLelement = document.createElement("ul")));
-        this.itemsHTMLelement.id = "ddm";
+        this.options = {
+            trigger,
+            changeToPointer,
+            offset,
+            center,
+            theme,
+            customDDMStyles,
+        }
+        this.itemsHTMLelement = document.createElement("div");
         this.itemsHTMLelement.classList.add("ddm");
         if (theme === "dark") this.itemsHTMLelement.classList.add("dark");
+        if (theme === "light") this.itemsHTMLelement.classList.add("light");
 
         // Items
-        const itemsElement = document.createElement("div");
+        const itemsElement = document.createElement("ul");
         itemsElement.classList.add("ddm__items");
         this.itemsHTMLelement.appendChild(itemsElement);
 
@@ -53,6 +61,10 @@ export class DropDownMenu {
         container.appendChild(this.itemsHTMLelement);
         container.appendChild(this.bridgeHTMLelement);
 
+
+        // # Custom style setting
+        if (this.options.customDDMStyles) Object.assign(this.itemsHTMLelement.style, this.options.customDDMStyles);
+
         // # Caching a few values
         const containerHeight = container.offsetHeight;
         const containerWidth = container.offsetWidth;
@@ -74,7 +86,6 @@ export class DropDownMenu {
         // ## Items Element
 
         if (this.options.center === true) {
-            console.log(containerWidth, DDMWidth);
             this.itemsHTMLelement.style.top = `${this.options.offset.x + containerHeight}px`;
             this.itemsHTMLelement.style.left = `${yOffset}px`;
         } else {
