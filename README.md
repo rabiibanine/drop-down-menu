@@ -1,6 +1,6 @@
 # Drop Down Menu
 
-TODO
+This is a drop down menu component you can drag and drop in your project and customize to your liking. A lot more features can be implemented but I'm satisfied by it's current state :).
 
 ## options
 
@@ -36,7 +36,7 @@ This option automatically centers the DDM relative to the container. This option
 
 ### options.theme
 
-This option selects a preconfigured theme, current available themes are "white" (default), "dark", "no-theme". The no theme option gives you a barren template of the ddm to for you to customize using custom style options.
+This option selects a preconfigured theme, current available themes are "white" (default), "dark". 
 
 -- Certain custom css properties might cause the ddms to behave in a bizarre way, customize with caution! (Example: When I tried changing the font, which in the code was changed before the center offset was calculated, the code couldn't center the ddm, so I had to cut and paste the code before that executed, I haven't thoroughly tested so idk if other bugs like this exist).
 
